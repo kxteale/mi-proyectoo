@@ -5,4 +5,4 @@ def saludar(nombre):
 if __name__ == "__main__":
     nombre = input("¿Cómo te llamas? ")
     saludar(nombre)
-    print("Fin del programa")
+    print("Fin del programa"
